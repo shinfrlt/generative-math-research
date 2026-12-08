@@ -8,7 +8,7 @@ This project focuses on the generative reinterpretation of fundamental mathemati
 ### Research Architecture: Local-to-Global Gluing
 This independent research is structured around a **"Local-to-Global Gluing"** methodology. Rather than monolithic, slow-moving treatises, the work is published as a series of precise, interconnected short notes. 
 
-* **The Published Foundation (80 Notes):** 
+* **The Published Foundation (90 Notes):** 
   Already published with Zenodo DOIs, these notes handle concrete structural mechanisms across algebra, geometry, and computation:
   * *Algebra & Category Theory:* Category theory, groupoids, posets, D-modules, braids, quaternions, $SU(2)$, non-commutativity.
   * *Geometry & Topology:* Sphere $S^4$, Thurston's 8 geometries, lemniscates, pushouts, monodromy, and the *Hyperplane Language Theory*.
@@ -26,6 +26,6 @@ As an independent researcher, maintaining financial and mental stability is the 
 
 ## Support and Collaborate
 If you believe that fundamental mathematics is adritical **Public Good** for the future of decentralized thechology and AI, consider supporting this journey.
-* **Giveth Project Page**: [Support via Giveth]()
+* **Giveth Project Page**: [Support via Giveth](https://www.giveth.io/project/independent-mathematical-research)
 
 This repository is automatically linked with Zenodo. Every major release is immutably archived with a permanent DOI.
