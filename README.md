@@ -8,13 +8,14 @@ This project focuses on the generative reinterpretation of fundamental mathemati
 ### Research Architecture: Local-to-Global Gluing
 This independent research is structured around a **"Local-to-Global Gluing"** methodology. Rather than monolithic, slow-moving treatises, the work is published as a series of precise, interconnected short notes. 
 
-* **The Published Foundation (90 Notes):** 
-  Already published with Zenodo DOIs, these notes handle concrete structural mechanisms across algebra, geometry, and computation:
-  * *Algebra & Category Theory:* Category theory, groupoids, posets, D-modules, braids, non-commutativity.
-  * *Geometry & Topology:* Sphere $S^4$, Thurston's 8 geometries, lemniscates, pushouts, monodromy, and the *Hyperplane Linguistics*.
-  * *Matrix & Structural Decomposition:* Householder transformations, Jordan canonical forms, sparsity, null spaces.
-  * *Analysis & Duality:* Zeta functions, $L$-functions, and dualities.
-  * *Symmetry & Dynamics:* Mirror symmetry, chirality, spdf orbital hierarchies, Bayesian updates.
+
+  - **The Published Foundation (96 Notes):** Already published with Zenodo DOIs under CC BY 4.0, these openly accessible notes provide adaptable structural tools across mathematics, dynamics, and complex systems:
+  - **Dynamic Grounding, Circulation & Adaptive Control:** Dynamic symbol grounding, triple-layer paths, thinning and "holes" as potential wells, finite-measure circulation, Markov stationary analysis on Weyl/Coxeter groups, and adaptive control under external load fluctuations.
+  - **Algebra & Category Theory:** Category theory, groupoids, posets, D-modules, braids, non-commutativity, and FRLT structural layers.
+  - **Geometry & Topology:** Sphere S4, Thurston's 8 geometries, lemniscates, pushouts, monodromy, and Hyperplane Linguistics.
+  - **Matrix & Structural Decomposition:** Householder transformations, Jordan canonical forms, sparsity, null spaces.
+  - **Analysis & Duality:** Zeta functions, L-functions, and dualities.
+  - **Symmetry & Dynamics:** Mirror symmetry, chirality, spdf orbital hierarchies, Bayesian updates.  
 
 ## Research Track Record
 The long-term development of these theories is backed by an extensive body of work. Over 90 research papers documenting this trajectory have been published and archived for public access.
