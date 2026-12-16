@@ -22,7 +22,7 @@ The long-term development of these theories is backed by an extensive body of wo
 * Digital Object Identifiers (DOIs): All major theoretical breakthroughs are minted with permanent DOIs via Zenodo to ensure open-access verification and rigorous tracking.
 
 ## Research Roadmap and Funding Goals
-As an independent researcher, maintaining financial and mental stability is the single biggest factor in sustaining this output. Funding received throgh this public-good ecosystem acts as a direct purchase of deep-thinking time, allowing me to bypass corporate/bureaucratic constrains and keep all output completely open-source.
+As an independent researcher, maintaining financial and mental stability is the single biggest factor in sustaining this output. Funding received through this public-good ecosystem acts as a direct purchase of deep-thinking time, allowing me to bypass corporate/bureaucratic constraints and keep all output completely open-source.
 
 ## Support and Collaborate
 If you believe that fundamental mathematics is adritical **Public Good** for the future of decentralized thechology and AI, consider supporting this journey.
