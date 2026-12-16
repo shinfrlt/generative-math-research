@@ -10,9 +10,9 @@ This independent research is structured around a **"Local-to-Global Gluing"** me
 
 * **The Published Foundation (90 Notes):** 
   Already published with Zenodo DOIs, these notes handle concrete structural mechanisms across algebra, geometry, and computation:
-  * *Algebra & Category Theory:* Category theory, groupoids, posets, D-modules, braids, quaternions, $SU(2)$, non-commutativity.
-  * *Geometry & Topology:* Sphere $S^4$, Thurston's 8 geometries, lemniscates, pushouts, monodromy, and the *Hyperplane Language Theory*.
-  * *Matrix & Structural Decomposition:* RREF, QR decomposition, Householder transformations, Jordan canonical forms, sparsity, null spaces.
+  * *Algebra & Category Theory:* Category theory, groupoids, posets, D-modules, braids, non-commutativity.
+  * *Geometry & Topology:* Sphere $S^4$, Thurston's 8 geometries, lemniscates, pushouts, monodromy, and the *Hyperplane Linguistics*.
+  * *Matrix & Structural Decomposition:* Householder transformations, Jordan canonical forms, sparsity, null spaces.
   * *Analysis & Duality:* Zeta functions, $L$-functions, and dualities.
   * *Symmetry & Dynamics:* Mirror symmetry, chirality, spdf orbital hierarchies, Bayesian updates.
 
