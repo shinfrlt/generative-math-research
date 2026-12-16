@@ -9,7 +9,7 @@ This project focuses on the generative reinterpretation of fundamental mathemati
 This independent research is structured around a **"Local-to-Global Gluing"** methodology. Rather than monolithic, slow-moving treatises, the work is published as a series of precise, interconnected short notes. 
 
 
-  - **The Published Foundation (96 Notes):** Already published with Zenodo DOIs under CC BY 4.0, these openly accessible notes provide adaptable structural tools across mathematics, dynamics, and complex systems:
+  - **The Published Foundation (90+ Notes):** Already published with Zenodo DOIs under CC BY 4.0, these openly accessible notes provide adaptable structural tools across mathematics, dynamics, and complex systems:
   - **Dynamic Grounding, Circulation & Adaptive Control:** Dynamic symbol grounding, triple-layer paths, thinning and "holes" as potential wells, finite-measure circulation, Markov stationary analysis on Weyl/Coxeter groups, and adaptive control under external load fluctuations.
   - **Algebra & Category Theory:** Category theory, groupoids, posets, D-modules, braids, non-commutativity, and FRLT structural layers.
   - **Geometry & Topology:** Sphere S4, Thurston's 8 geometries, lemniscates, pushouts, monodromy, and Hyperplane Linguistics.
